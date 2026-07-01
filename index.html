@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <title>CoolKid169</title>
+
+</head>
+
+<body style="font-family: Arial; text-align: center; background: lightblue;">
+
+  <h1>🎉 Welcome to CoolKid169! 🎉</h1>
+
+  <p>Need something to do?</p>
+
+  <button onclick="idea()">I'm Bored!</button>
+
+  <p id="result"></p>
+
+  <script>
+
+    const ideas = [
+
+      "Build a LEGO creation!",
+
+      "Draw your dream animal!",
+
+      "Go outside and play!",
+
+      "Read a fun book!",
+
+      "Have a dance party!",
+
+      "Make a paper airplane!"
+
+    ];
+
+    function idea() {
+
+      document.getElementById("result").innerHTML =
+
+        ideas[Math.floor(Math.random() * ideas.length)];
+
+    }
+
+  </script>
+
+</body>
+
+</html>
